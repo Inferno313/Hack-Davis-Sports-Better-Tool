@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Daybreak</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Daybreak</h1>
+      <span id="clock"></span>
+    </header>
+
+    <section class="card" id="briefingCard">
+      <p class="headline" id="headline">Waiting for this morning's briefing&hellip;</p>
+      <div class="stat-row" id="sleepStats"></div>
+      <div id="intensityRow"></div>
+    </section>
+
+    <section class="card">
+      <h2>Today's Tasks</h2>
+      <ul class="list" id="taskList"><li class="task-meta">Nothing yet.</li></ul>
+    </section>
+
+    <section class="card">
+      <h2>Today's Calendar</h2>
+      <ul class="list" id="calendarList"><li class="task-meta">Nothing yet.</li></ul>
+    </section>
+
+    <section class="card" id="carryOverCard" hidden>
+      <h2>Continuing From Yesterday</h2>
+      <ul class="list" id="carryOverList"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Voice</h2>
+      <div class="controls">
+        <button class="primary" id="playBtn">Play Briefing</button>
+        <button id="micBtn">🎙 Ask a Follow-up</button>
+        <button id="refreshBtn">Regenerate</button>
+      </div>
+      <form id="queryForm">
+        <input id="queryInput" type="text" placeholder="Or type a follow-up question&hellip;" />
+        <button type="submit">Ask</button>
+      </form>
+      <div id="status"></div>
+      <div id="transcript"></div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
